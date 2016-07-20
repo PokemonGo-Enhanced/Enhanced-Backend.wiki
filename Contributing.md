@@ -27,8 +27,7 @@ in the #enhanced channel and we'll help you figure it out!
 Or just send us a PR, you know how it goes.
 
 
-## In-depth TODO
-### UI
+## TODO
 - [ ] Scaffold the UI. Can be anything, Angular 2 with bootstrap, whatever.
 - [ ] Create a page for displaying player details, can start out basic.
 Player info will be gotten over a REST API at `/api/player`
@@ -46,7 +45,3 @@ Everything you need is at the [wiki page](https://github.com/rubenvereecken/Poke
 ### Current Mockups
 ![](https://github.com/rubenvereecken/PokemonGo-Enhanced/blob/master/img/mockup-transfer.png)
 ![](https://github.com/rubenvereecken/PokemonGo-Enhanced/blob/master/img/mockup-settings.png)
-
-### Ideas
-You've got an original idea?
-Sure, throw it in the Issues section.
