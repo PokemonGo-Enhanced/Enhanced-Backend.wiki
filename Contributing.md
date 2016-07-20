@@ -12,9 +12,9 @@ You've come to the right place.
 ## Team Composition
 This is the current situation.
 
-- Ruben Vereecken: all-around dev, initiator of the project
+- [Ruben](https://github.com/rubenvereecken): Iniator, all-around dev
 - [Josh](http://joshfabian.com/): Designer
-- [Patrik](https://github.com/PatrikChr): His name is Patrik and he's recreating breathtaking UIs.
+- [Patrik](https://github.com/PatrikChr): His name is Patrik and he's recreating breathtaking UIs
 - Jozsi ?
 
 We'd love your help though!
