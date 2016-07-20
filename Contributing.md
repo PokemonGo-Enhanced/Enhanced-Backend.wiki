@@ -29,15 +29,13 @@ Or just send us a PR, you know how it goes.
 
 ## TODO
 - [ ] Scaffold the UI. Can be anything, Angular 2 with bootstrap, whatever.
-- [ ] Create a page for displaying player details, can start out basic.
-Player info will be gotten over a REST API at `/api/player`
 - [ ] Create a page for basic config: turning on/off functionality.
-We can hash this API out together, should be at `/api/config`
-- [ ] Create a page for bulk transfer. Think on the design.
-It should have at least a way of fetching all current pokemons,
-then have something to multi-select them, then hit a button to transfer them.
-API can be something like `GET /api/player/pokemon` for now
-and `POST /api/rpc/release`, I'm thinking.
+- [ ] Create a page for displaying player details, can start out basic. Should have player stats.
+- [ ] Create a pokemon page
+- [ ] Add a transfer button to each pokemon
+- [ ] Add a conditional evolve button to each pokemon
+- [ ] Add bulk transfer to pokemon page
+
 
 ### Development
 Everything you need is at the [wiki page](https://github.com/rubenvereecken/PokemonGo-Enhanced/wiki/Development).
