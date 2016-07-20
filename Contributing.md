@@ -40,6 +40,9 @@ then have something to multi-select them, then hit a button to transfer them.
 API can be something like `GET /api/player/pokemon` for now
 and `POST /api/rpc/release`, I'm thinking.
 
+### Development
+Everything you need is at the [wiki page](https://github.com/rubenvereecken/PokemonGo-Enhanced/wiki/Development).
+
 ### Current Mockups
 ![](https://github.com/rubenvereecken/PokemonGo-Enhanced/blob/master/img/mockup-transfer.png)
 ![](https://github.com/rubenvereecken/PokemonGo-Enhanced/blob/master/img/mockup-settings.png)
