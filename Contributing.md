@@ -14,7 +14,7 @@ This is the current situation.
 
 - Ruben Vereecken: all-around dev, initiator of the project
 - [Josh](http://joshfabian.com/): Designer
-- Patrik: Yep his name is patrik and he creates inspiring UIs.
+- [Patrik](https://github.com/PatrikChr): His name is Patrik and he's recreating breathtaking UIs.
 - Jozsi ?
 
 We'd love your help though!
