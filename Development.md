@@ -28,7 +28,6 @@ Returns a rather large player object.
 
 ```
 {
-{
   "location": {
     "latitude": 51.16952133178711,
     "longitude": 4.403346061706543,
@@ -60,7 +59,6 @@ Returns a rather large player object.
     },
     "small_rattata_caught": 4
   }
-}
 }
 ```
 
@@ -153,3 +151,14 @@ and values are amounts.
   }
 }
 ```
+
+## Release Pokemon
+```
+POST /api/rpc/release
+{
+  "id": pokemon_id
+}
+```
+Returns
+- 200: Success
+- 500: Remote server failed (includes message)
