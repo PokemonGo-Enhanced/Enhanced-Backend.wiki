@@ -104,53 +104,52 @@ and values are amounts.
 
 ```
 {
-  "0": {
-    "item_id": "ITEM_INCUBATOR_BASIC_UNLIMITED",
+  "ITEM_INCUBATOR_BASIC_UNLIMITED": {
     "count": 1,
     "unseen": true
   },
-  "1": {
-    "item_id": "ITEM_INCUBATOR_BASIC"
+  "ITEM_INCUBATOR_BASIC": {
+    "unseen": false
   },
-  "2": {
-    "item_id": "ITEM_REVIVE",
-    "count": 24
+  "ITEM_REVIVE": {
+    "count": 24,
+    "unseen": false
   },
-  "3": {
-    "item_id": "ITEM_RAZZ_BERRY",
-    "count": 37
+  "ITEM_RAZZ_BERRY": {
+    "count": 37,
+    "unseen": false
   },
-  "4": {
-    "item_id": "ITEM_LUCKY_EGG",
-    "count": 2
+  "ITEM_LUCKY_EGG": {
+    "count": 2,
+    "unseen": false
   },
-  "5": {
-    "item_id": "ITEM_POKE_BALL",
-    "count": 36
+  "ITEM_POKE_BALL": {
+    "count": 36,
+    "unseen": false
   },
-  "6": {
-    "item_id": "ITEM_GREAT_BALL",
-    "count": 34
+  "ITEM_GREAT_BALL": {
+    "count": 34,
+    "unseen": false
   },
-  "7": {
-    "item_id": "ITEM_INCENSE_ORDINARY",
-    "count": 3
+  "ITEM_INCENSE_ORDINARY": {
+    "count": 3,
+    "unseen": false
   },
-  "8": {
-    "item_id": "ITEM_POTION",
-    "count": 31
+  "ITEM_POTION": {
+    "count": 31,
+    "unseen": false
   },
-  "9": {
-    "item_id": "ITEM_SUPER_POTION",
-    "count": 50
+  "ITEM_SUPER_POTION": {
+    "count": 50,
+    "unseen": false
   },
-  "10": {
-    "item_id": "ITEM_HYPER_POTION",
-    "count": 33
+  "ITEM_HYPER_POTION": {
+    "count": 33,
+    "unseen": false
   },
-  "11": {
-    "item_id": "ITEM_TROY_DISK",
-    "count": 3
+  "ITEM_TROY_DISK": {
+    "count": 3,
+    "unseen": false
   }
 }
 ```
