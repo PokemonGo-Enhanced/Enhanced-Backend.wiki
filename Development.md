@@ -66,7 +66,7 @@ Returns a rather large player object.
 
 ## Pokemons
 ```
-GET /api/pokemons
+GET /api/pokemon
 ```
 Returns a list of [POGOProtos.Data.PokemonData](https://github.com/AeonLucid/POGOProtos/blob/master/src/POGOProtos/Data/PokemonData.proto)
 
